@@ -1,326 +1,162 @@
 [
   {
-    "id": "39rpm-official-discography",
-    "title": "5th Album『39rpm』限定盤 作品情報",
-    "publisher": "日本コロムビア（公式）",
-    "type": "official",
+    "id": "official-discography",
+    "title": "伊藤美来 ディスコグラフィー",
+    "publisher": "日本コロムビア",
+    "kind": "公式",
+    "url": "https://columbia.jp/itomiku/disco.html",
+    "published": "随時更新",
+    "checked": "2026-12-08",
+    "note": "作品名・発売日・アルバム収録情報の確認に使用。"
+  },
+  {
+    "id": "39rpm-official",
+    "title": "5th Album『39rpm』限定盤 商品情報",
+    "publisher": "日本コロムビア",
+    "kind": "公式",
     "url": "https://columbia.jp/artist-info/itomiku/discography/COCX-42744.html",
-    "date": "2026-10-07発売",
-    "note": "発売日、収録曲、rotate MV・メイキング、限定盤付属内容の確認。"
+    "published": "2026-10-07発売",
+    "checked": "2026-12-08",
+    "note": "「rotate」MV・メイキング映像、限定盤フォトブック付属情報。撮影場所の特定資料ではありません。"
   },
   {
-    "id": "39rpm-official-post",
-    "title": "伊藤美来公式Instagram投稿｜39rpm限定盤ジャケットのオフショット",
-    "publisher": "伊藤美来公式Instagram（転載表示を含む検索結果）",
-    "type": "official",
-    "url": "https://www.instagram.com/p/DdMK03ODGew/",
-    "date": "2026-09-12",
-    "note": "投稿文に「ロケ地は海」と記載。海岸名・地域は不明。"
-  },
-  {
-    "id": "amagi-tunnel-business",
-    "title": "旧天城トンネル｜施設情報",
-    "publisher": "施設情報・地図検索",
-    "type": "facility",
-    "url": "https://www.google.com/maps/search/?api=1&query=旧天城トンネル+静岡県",
-    "date": "参照日 2026-12-08",
-    "note": "候補地点の所在地確認。作品との関連は未確認。"
-  },
-  {
-    "id": "aromic-closed",
-    "title": "いこーよ｜アロミックスタイル京都手作りアロマ体験ラボ（閉業表示）",
-    "publisher": "いこーよ",
-    "type": "facility",
-    "url": "https://iko-yo.net/facilities/92880",
-    "date": "参照日 2026-12-08",
-    "note": "旧店舗所在地と閉店表示の補助確認。"
-  },
-  {
-    "id": "aromic-marui-official",
-    "title": "京都マルイ｜閉店のご挨拶・旧ショップ案内",
-    "publisher": "丸井（公式）",
-    "type": "official",
-    "url": "https://www.0101.co.jp/088/?from=01_sp_st074_guide-category_foot_store",
-    "date": "2020年",
-    "note": "京都マルイ閉店と旧テナント情報の参考。"
-  },
-  {
-    "id": "beyond-shueisha",
-    "title": "集英社｜デジタル限定写真集『BEYOND』",
-    "publisher": "集英社（公式）",
-    "type": "official",
-    "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08000000050107000000",
-    "date": "2021-04-19発売",
-    "note": "作品名・発売日・書誌情報を確認。撮影地の説明は確認できていない。"
-  },
-  {
-    "id": "columbia-discography",
-    "title": "日本コロムビア｜伊藤美来 ディスコグラフィー",
-    "publisher": "日本コロムビア（公式）",
-    "type": "official",
-    "url": "https://columbia.jp/artist-info/itomiku/discography/",
-    "date": "随時更新",
-    "note": "アルバム作品の確認に使用。"
-  },
-  {
-    "id": "columbia-single",
-    "title": "日本コロムビア｜伊藤美来 シングルディスコグラフィー",
-    "publisher": "日本コロムビア（公式）",
-    "type": "official",
-    "url": "https://columbia.jp/artist-info/itomiku/discography/single.html",
-    "date": "随時更新",
-    "note": "シングル12作の発売日・作品情報の照合に使用。"
-  },
-  {
-    "id": "daikeien-mapfan",
-    "title": "MapFan｜大慶園の地図・住所",
-    "publisher": "MapFan",
-    "type": "facility",
-    "url": "https://mapfan.com/spots/S433%2CJ%2C7FCA0",
-    "date": "参照日 2026-12-08",
-    "note": "大慶園の所在地と座標の参考。"
-  },
-  {
-    "id": "hakone-tamadare",
-    "title": "箱根町観光協会｜天成園・玉簾の瀧周辺",
-    "publisher": "箱根町観光協会",
-    "type": "official",
-    "url": "https://www.hakone.or.jp/323",
-    "date": "参照日 2026-12-08",
-    "note": "敷地内の庭園・滝など施設概要。"
-  },
-  {
-    "id": "hakone-tenseien",
-    "title": "箱根町観光協会｜天成園",
-    "publisher": "箱根町観光協会",
-    "type": "official",
-    "url": "https://www.hakone.or.jp/5298",
-    "date": "参照日 2026-12-08",
-    "note": "住所・営業時間・施設概要。"
-  },
-  {
-    "id": "hirameki-mv",
-    "title": "伊藤美来 Official Music Channel｜閃きハートビート MV",
-    "publisher": "日本コロムビア／公式YouTube",
-    "type": "official",
-    "url": "https://www.youtube.com/watch?v=4YFTPrt8OdM",
-    "date": "2026-01-15公開情報",
-    "note": "MV概要とSpecial Thanks（法輪寺、SHIN-SETSU、nazuna、おはりばこ、AROMIC style）の確認。クレジットは登場カットの断定とは分けて扱う。"
-  },
-  {
-    "id": "hosono-business",
-    "title": "稲取細野高原｜施設情報",
-    "publisher": "施設情報・地図検索",
-    "type": "facility",
-    "url": "https://www.google.com/maps/search/?api=1&query=稲取細野高原+静岡県",
-    "date": "参照日 2026-12-08",
-    "note": "候補地点の地域情報。作品との関連は未確認。"
-  },
-  {
-    "id": "kissaginza-closed",
-    "title": "リビング東京｜喫茶店 銀座・2026年8月9日閉店",
-    "publisher": "サンケイリビング新聞社（地域記事）",
-    "type": "facility",
-    "url": "https://mrs.living.jp/tokyo/newopen/article/6894714",
-    "date": "2026-08-11",
-    "note": "閉店日と恵比寿南1-3-9の旧店舗住所を確認。"
-  },
-  {
-    "id": "kissaginza-tabelog",
-    "title": "食べログ｜喫茶 銀座（閉店）",
-    "publisher": "食べログ",
-    "type": "facility",
-    "url": "https://tabelog.com/tokyo/A1303/A130302/13018336/dtlmap/",
-    "date": "2026年4月更新情報を含む",
-    "note": "旧店舗住所・恵比寿駅からの案内の参考。MVとの関係は証明しない。"
-  },
-  {
-    "id": "koimovie-interview",
-    "title": "MusicVoice｜伊藤美来『恋はMovie』インタビュー",
-    "publisher": "MusicVoice（インタビュー）",
-    "type": "interview",
-    "url": "https://voisjp.me/news/100993/",
-    "date": "2018年頃",
-    "note": "本人がMV撮影場所を千葉の大慶園と説明。"
-  },
-  {
-    "id": "kokou-interview",
-    "title": "ぴあ音楽｜伊藤美来インタビュー『孤高の光 Lonely dark』",
-    "publisher": "ぴあ音楽",
-    "type": "interview",
-    "url": "https://lp.p.pia.jp/article/news/117171/index.html",
-    "date": "2020年頃",
-    "note": "MVに湖畔や洋館のような場所が登場し、早朝の湖畔撮影だったことを本人が説明。具体的な湖名は記載なし。"
-  },
-  {
-    "id": "kyoto-horinji",
-    "title": "京都府観光連盟｜法輪寺",
-    "publisher": "京都府観光連盟",
-    "type": "official",
-    "url": "https://www.kyoto-kankou.or.jp/info_search/292",
-    "date": "参照日 2026-12-08",
-    "note": "嵐山法輪寺の所在地・拝観・アクセス情報。"
-  },
-  {
-    "id": "mapion-kurozaki",
-    "title": "Mapion｜黒崎の鼻",
-    "publisher": "Mapion",
-    "type": "facility",
-    "url": "https://www.mapion.co.jp/phonebook/M07008/14210/L0640556/",
-    "date": "参照日 2026-12-08",
-    "note": "住所・最寄り駅・駅からの距離の参考。"
-  },
-  {
-    "id": "miura-kurozaki",
-    "title": "三浦市観光協会｜黒崎の鼻",
-    "publisher": "みうら観光ガイド（三浦市観光協会）",
-    "type": "official",
+    "id": "miura-guide",
+    "title": "黒崎の鼻",
+    "publisher": "三浦市観光協会 みうら観光ガイド",
+    "kind": "観光協会",
     "url": "https://miura-info.ne.jp/sightseeing/nature-15/",
-    "date": "参照日 2026-12-08",
-    "note": "所在地、アクセス、駐車場・トイレ情報の参考。作品との関連は別途検証。"
+    "published": "日付記載なし",
+    "checked": "2026-12-08",
+    "note": "住所・アクセス・駐車場・トイレ等の現地案内。作品との関連を証明する情報ではありません。"
   },
   {
-    "id": "mujaki-blog",
-    "title": "伊藤美来オフィシャルブログ｜写真集『むじゃき。』",
-    "publisher": "伊藤美来（公式ブログ）",
-    "type": "official",
-    "url": "https://ameblo.jp/itou-miku/entry-12188562831.html",
-    "date": "2016年8月",
-    "note": "写真集撮影場所がグアムと本人が紹介。"
+    "id": "daikeien-interview",
+    "title": "新しいことを始める人の背中を押したい、伊藤美来 音楽で応援",
+    "publisher": "vois（旧MusicVoice）",
+    "kind": "本人インタビュー",
+    "url": "https://voisjp.me/news/100993/",
+    "published": "2018-08-19",
+    "checked": "2026-12-08",
+    "note": "伊藤美来さん本人が『恋はMovie』のMV撮影場所として千葉の大慶園を明言。施設内の撮影シーンの個別地点までは未特定。"
   },
   {
-    "id": "mujaki-interview",
-    "title": "マイナビニュース｜伊藤美来1st写真集インタビュー",
-    "publisher": "マイナビニュース",
-    "type": "interview",
-    "url": "https://news.mynavi.jp/article/20160930-itomiku/3",
-    "date": "2016-09-30",
-    "note": "写真集がグアム撮影であることを本人への質問・回答で確認。"
-  },
-  {
-    "id": "nazuna-business",
-    "title": "Glass Studio nazuna 薺｜施設情報（検索結果）",
-    "publisher": "Googleビジネスプロフィール等の施設情報",
-    "type": "facility",
-    "url": "https://www.google.com/maps/search/?api=1&query=ガラス工房+nazuna+薺+京都",
-    "date": "参照日 2026-12-08",
-    "note": "住所候補の参考。現行営業・移転・撮影地点の追加確認が必要。"
-  },
-  {
-    "id": "oharibako-official",
-    "title": "京都 おはりばこ｜公式店舗情報",
-    "publisher": "京都 おはりばこ（公式）",
-    "type": "official",
-    "url": "https://oharibako.com/",
-    "date": "随時更新",
-    "note": "店舗住所・営業時間・来店情報。"
-  },
-  {
-    "id": "pasta-mv",
-    "title": "伊藤美来 Official Music Channel｜パスタ MV",
-    "publisher": "日本コロムビア／公式YouTube",
-    "type": "official",
-    "url": "https://www.youtube.com/watch?v=9ycB4_XtSX4",
-    "date": "参照日 2026-12-08",
-    "note": "公式MV・メイキングの存在確認。喫茶銀座との関連を示す公式説明は確認できていない。"
-  },
-  {
-    "id": "rotate-official-video",
-    "title": "伊藤美来 Official Music Channel｜rotate MV",
-    "publisher": "伊藤美来 Official Music Channel（公式YouTube）",
-    "type": "official",
-    "url": "https://www.youtube.com/watch?v=liczqW9ctXU",
-    "date": "2026-10-07公開",
-    "note": "39rpm収録「rotate」の公式MV。動画内の撮影地特定は未実施。"
-  },
-  {
-    "id": "sheer-oricon",
-    "title": "ORICON｜写真集『Sheer』発売記念インタビュー",
-    "publisher": "ORICON NEWS",
-    "type": "interview",
-    "url": "https://www.oricon.co.jp/news/2216982/full/",
-    "date": "2021-12-10",
-    "note": "本人が種子島・伊東の撮影について説明。スイートハウスわかばの撮影確認は含まない。"
-  },
-  {
-    "id": "sheer-shogakukan",
-    "title": "小学館｜伊藤美来写真集『Sheer』",
-    "publisher": "小学館（公式）",
-    "type": "official",
-    "url": "https://www.shogakukan.co.jp/books/09682379",
-    "date": "2021-12-10発売",
-    "note": "写真集の書誌情報・種子島ロケ地の説明。"
-  },
-  {
-    "id": "sheer-vlog-ito",
-    "title": "伊藤美来写真集公式｜Sheer 撮影VLOG 伊東編",
-    "publisher": "伊藤美来写真集公式YouTube",
-    "type": "official",
-    "url": "https://www.youtube.com/results?search_query=伊藤美来写真集+Sheer+撮影VLOG+伊東編",
-    "date": "2021年頃",
-    "note": "伊東編の公式VLOGを確認するための検索リンク。"
-  },
-  {
-    "id": "sheer-vlog-tanegashima",
-    "title": "伊藤美来写真集公式｜Sheer 撮影VLOG 種子島編",
-    "publisher": "伊藤美来写真集公式YouTube",
-    "type": "official",
-    "url": "https://www.youtube.com/watch?v=-q0WQWs4Boc",
-    "date": "2021-11-20",
-    "note": "種子島編の公式撮影VLOG。"
-  },
-  {
-    "id": "shimoda-station-mapfan",
-    "title": "MapFan｜伊豆急下田駅",
-    "publisher": "MapFan",
-    "type": "facility",
-    "url": "https://mapfan.com/spots/SCH%2CJ%2CX27",
-    "date": "参照日 2026-12-08",
-    "note": "駅所在地・座標の参考。作品との関連は未確認。"
-  },
-  {
-    "id": "shinsetsu-teramachi",
-    "title": "寺町京極商店街｜SHIN-SETSU",
-    "publisher": "寺町京極商店街",
-    "type": "official",
-    "url": "https://www.kyoto-teramachi.or.jp/shop/w062_2f/",
-    "date": "参照日 2026-12-08",
-    "note": "SHIN-SETSUの住所・店舗情報。"
-  },
-  {
-    "id": "tamadare-navitime",
-    "title": "NAVITIME｜玉簾の瀧・飛烟の瀧",
-    "publisher": "NAVITIME",
-    "type": "facility",
-    "url": "https://www.navitime.co.jp/poi?spot=02301-2100387",
-    "date": "参照日 2026-12-08",
-    "note": "天成園内の住所・座標・庭園の開放時間目安。"
+    "id": "kyoto-hourinji",
+    "title": "法輪寺（嵐山）",
+    "publisher": "京都府観光連盟",
+    "kind": "自治体・観光協会",
+    "url": "https://www.kyoto-kankou.or.jp/info_search/292",
+    "published": "日付記載なし",
+    "checked": "2026-12-08",
+    "note": "所在地・アクセス・拝観情報の確認。作品クレジットとは別の施設情報。"
   },
   {
     "id": "tenseien-official",
-    "title": "天成園｜公式FAQ・アクセス",
-    "publisher": "天成園（公式）",
-    "type": "official",
-    "url": "https://www.tenseien.co.jp/faq/?category=交通",
-    "date": "随時更新",
-    "note": "所在地・箱根湯本駅からのアクセス・敷地内に玉簾の瀧があることの確認。"
+    "title": "天成園 公式サイト・アクセス案内",
+    "publisher": "天成園",
+    "kind": "施設公式",
+    "url": "https://www.tenseien.co.jp/",
+    "published": "随時更新",
+    "checked": "2026-12-08",
+    "note": "所在地・敷地内施設・入場条件を訪問前に確認するための公式情報。"
   },
   {
-    "id": "tsuioku-shueisha",
-    "title": "集英社｜デジタル限定写真集『追憶とモノローグ』",
-    "publisher": "集英社（公式）",
-    "type": "official",
-    "url": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08000000011740000000",
-    "date": "2019-09-14発売",
-    "note": "作品名・発売日・書誌情報を確認。撮影地の説明は確認できていない。"
+    "id": "hakone-tamadare",
+    "title": "玉簾の瀧・飛烟の瀧",
+    "publisher": "箱根ナビ",
+    "kind": "観光情報",
+    "url": "https://www.hakonenavi.jp/spot/1151",
+    "published": "日付記載なし",
+    "checked": "2026-12-08",
+    "note": "所在地・アクセス・見学案内。写真集との関連は未確認。"
   },
   {
-    "id": "twipla-shocking",
-    "title": "TwiPla｜Shocking Blue MV再現企画",
-    "publisher": "TwiPla（ファン企画）",
-    "type": "fan",
-    "url": "https://www.twipla.jp/events/251262",
-    "date": "2017年頃",
-    "note": "渋谷周辺を推測するファン企画。ただし本文はエイプリルフール企画と明記。撮影地の裏付けとしては使用しない。"
+    "id": "kissa-tabelog",
+    "title": "喫茶 銀座（閉店）店舗情報・地図",
+    "publisher": "食べログ",
+    "kind": "店舗情報（第三者）",
+    "url": "https://tabelog.com/tokyo/A1303/A130302/13018336/dtlmap/",
+    "published": "随時更新",
+    "checked": "2026-12-08",
+    "note": "旧店舗住所と閉業状態の補助確認。店舗情報サイトの掲載内容は独立した公式情報ではありません。"
+  },
+  {
+    "id": "kissa-closure",
+    "title": "8月9日（日）閉店！『喫茶店 銀座』@恵比寿",
+    "publisher": "リビング東京",
+    "kind": "地域メディア",
+    "url": "https://mrs.living.jp/tokyo/newopen/article/6894714",
+    "published": "2026-08-11",
+    "checked": "2026-12-08",
+    "note": "2026年8月9日の閉店日と住所。現地再確認は未実施。"
+  },
+  {
+    "id": "izu-guide",
+    "title": "伊豆半島 観光情報",
+    "publisher": "伊豆エリア各自治体・観光協会",
+    "kind": "地域情報",
+    "url": "https://www.shimoda-city.info/",
+    "published": "随時更新",
+    "checked": "2026-12-08",
+    "note": "伊豆候補地の現地情報調査入口。個々の候補と作品の対応を証明する出典ではありません。"
+  },
+  {
+    "id": "amagi-city",
+    "title": "天城山隧道（通称：旧天城トンネル）",
+    "publisher": "伊豆市観光情報サイト",
+    "kind": "自治体公式",
+    "url": "https://kanko.city.izu.shizuoka.jp/sightseeing/amagisanzuidou/",
+    "published": "随時更新",
+    "checked": "2026-12-08",
+    "note": "住所・文化財情報・駐車場等の確認。作品との関連を証明する情報ではありません。"
+  },
+  {
+    "id": "amagi-map",
+    "title": "旧天城トンネルの位置参考",
+    "publisher": "ツーリング目的地マップ",
+    "kind": "地図・第三者",
+    "url": "https://touring.2strokegoat.com/p/shizuoka-kyu-amagi-tunnel/",
+    "published": "随時更新",
+    "checked": "2026-12-08",
+    "note": "座標の参考。現地公式案内を優先し、ピンはトンネル周辺の代表点です。"
+  },
+  {
+    "id": "daikeien-map",
+    "title": "大慶園の緯度・経度",
+    "publisher": "MapFan",
+    "kind": "地図・第三者",
+    "url": "https://mapfan.com/spots/S433%2CJ%2C7FCA0",
+    "published": "随時更新",
+    "checked": "2026-12-08",
+    "note": "施設代表点の座標確認に使用。施設内の撮影地点ではありません。"
+  },
+  {
+    "id": "miura-map",
+    "title": "黒崎の鼻の位置参考",
+    "publisher": "釣り場情報データベース",
+    "kind": "地図・第三者",
+    "url": "https://www.turiba-spot-ichiran.com/kurosakinohana/",
+    "published": "随時更新",
+    "checked": "2026-12-08",
+    "note": "地形の位置参考。観光・立入情報は三浦市観光協会の案内を優先してください。"
+  },
+  {
+    "id": "hourinji-map",
+    "title": "嵐山 法輪寺の住所・緯度経度",
+    "publisher": "NAVITIME",
+    "kind": "地図・第三者",
+    "url": "https://www.navitime.co.jp/poi?spot=02301-1301395",
+    "published": "随時更新",
+    "checked": "2026-12-08",
+    "note": "施設代表点の座標確認に使用。MVの撮影地点とは区別しています。"
+  },
+  {
+    "id": "tenseien-map",
+    "title": "天成園の住所・緯度経度",
+    "publisher": "NAVITIME",
+    "kind": "地図・第三者",
+    "url": "https://www.navitime.co.jp/poi?spot=01140-RK84721",
+    "published": "随時更新",
+    "checked": "2026-12-08",
+    "note": "施設代表点の座標確認に使用。写真集の撮影カット地点とは区別しています。"
   }
 ]

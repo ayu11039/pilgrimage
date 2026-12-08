@@ -95,12 +95,13 @@
           <div class="filter-group"><label for="mapRegionFilter">地域</label><select id="mapRegionFilter"><option value="all">すべての地域</option></select></div>
           <div class="filter-group"><label for="mapTypeFilter">撮影区分</label><select id="mapTypeFilter"><option value="all">すべて</option><option value="MV">MV</option><option value="ジャケット">ジャケット</option><option value="写真集">写真集</option><option value="メイキング">メイキング</option><option value="公式クレジット">公式クレジット</option></select></div>
           <div class="filter-group"><label for="mapConfidenceFilter">確度</label><select id="mapConfidenceFilter"><option value="all">すべて</option><option value="S">S：公式確認</option><option value="A">A：特定済み</option><option value="B">B：有力候補</option><option value="C">C：地域のみ</option><option value="U">U：調査中</option></select></div>
+          <div class="filter-group"><label for="mapVisitFilter">訪問条件</label><select id="mapVisitFilter"><option value="all">すべて</option><option value="public">一般公開・通行可能</option><option value="restricted">施設利用・許可等の条件あり</option><option value="closed">閉業・旧店舗</option><option value="unknown">未確認</option></select></div>
           <div class="filter-actions"><button class="button button-quiet button-full" id="resetMapFilters">条件をリセット</button></div>
           <div class="sidebar-results-head"><strong>地点一覧</strong><span id="mapResultCount">0件</span></div>
           <div id="mapLocationList" class="map-location-list"></div>
           <div class="map-disclaimer">※ ピンの位置は施設・地形の代表点です。撮影カットそのものの位置と異なる場合があります。</div>
         </aside>
-        <div class="map-main"><div id="mainMap" class="main-map" aria-label="インタラクティブ聖地マップ"></div><div class="map-key"><span><i class="key-dot official"></i>公式根拠あり</span><span><i class="key-dot candidate"></i>候補・推定</span></div><div id="mapEmpty" class="map-empty hidden">条件に一致するピンはありません。地域情報のみの候補は一覧の「地図未掲載」に表示されます。</div></div>
+        <div class="map-main"><div id="mainMap" class="main-map" aria-label="インタラクティブ聖地マップ"></div><div id="mainMapStatus" class="map-status" hidden role="status"></div><div class="map-key"><span><i class="key-dot official"></i>MV等</span><span><i class="key-dot photo"></i>写真集</span><span><i class="key-dot making"></i>メイキング</span><span><i class="key-dot closure"></i>閉業記録</span><span><i class="key-dot candidate"></i>候補・推定</span></div><div id="mapEmpty" class="map-empty hidden">条件に一致するピンはありません。地域情報のみの候補は一覧の「地図未掲載」に表示されます。</div></div>
       </div>
     </section>
 
@@ -139,9 +140,5 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
   <script src="assets/js/app.js"></script>
-  <script src="assets/js/map.js"></script>
-  <script src="assets/js/search.js"></script>
-  <script src="assets/js/favorites.js"></script>
-  <script src="assets/js/route.js"></script>
 </body>
 </html>

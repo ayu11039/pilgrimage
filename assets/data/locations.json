@@ -1,27 +1,783 @@
 [
-  {"id":"kurosaki-hana","name":"黒崎の鼻","prefecture":"神奈川県","city":"三浦市初声町下宮田","address":"神奈川県三浦市初声町下宮田","lat":35.179051,"lng":139.637981,"mapPrecision":"自然地形の代表点","region":"神奈川・三浦半島","kind":"海岸・自然","shootingType":["MV"],"workIds":["single-awa"],"confidence":"C","relation":"関連候補","currentStatus":"自然地形・一般立入可能な海岸エリア（駐車場・トイレなし）","access":"京浜急行バス「宮田」下車、徒歩約18分（観光協会案内）","nearest":"京急 三崎口駅（バス利用）","scene":"海岸・草地のカット候補。MVの特定フレームとの照合は未確認。","notes":"位置は黒崎の鼻そのものの代表点。作品との関連は調査中です。海岸は足場が不安定な場所があり、荒天・高波時は近づかないでください。","sources":["miura-kurozaki","mapion-kurozaki"],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=黒崎の鼻+神奈川県三浦市","osm":"https://www.openstreetmap.org/?mlat=35.179051&mlon=139.637981#map=16/35.179051/139.637981"},
-  {"id":"shibuya-area","name":"渋谷駅周辺（候補エリア）","prefecture":"東京都","city":"渋谷区","address":"東京都渋谷区・渋谷駅周辺（詳細地点未確認）","region":"東京・渋谷・新宿・恵比寿","kind":"市街地・高架下候補","shootingType":["MV"],"workIds":["single-shocking"],"confidence":"U","relation":"未確認","currentStatus":"再開発により景観変化の可能性。個別地点・撮影当時の照合が必要","nearest":"渋谷駅","scene":"高架下・階段・トンネル等の候補情報。該当カット未照合。","notes":"正確な位置が確認できていないため地図ピンは設置していません。ファンの再現企画ページはエイプリルフール企画と明記されており、撮影地の証拠としては扱いません。","sources":["twipla-shocking"],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=渋谷駅+東京都"},
-  {"id":"accord-shinjuku","name":"アコード新宿ビル（候補）","prefecture":"東京都","city":"新宿区","address":"東京都新宿区（番地・撮影との関連未確認）","region":"東京・渋谷・新宿・恵比寿","kind":"ビル・屋上候補","shootingType":["MV"],"workIds":["single-shocking"],"confidence":"U","relation":"未確認","currentStatus":"屋上は一般立入不可として扱う","nearest":"所在地・最寄り駅は要調査","scene":"屋上候補。撮影に使用されたという一次資料は未確認。","notes":"住所・敷地境界・建物の現状を確認できていません。訪問・撮影目的で敷地や屋上に立ち入らないでください。","sources":[],"lastChecked":"2026-12-08"},
-  {"id":"daikeien","name":"大慶園","prefecture":"千葉県","city":"市川市大町","address":"千葉県市川市大町358","lat":35.7632956,"lng":139.9697863,"mapPrecision":"施設代表点","region":"千葉・市川","kind":"アミューズメント施設","shootingType":["MV"],"workIds":["single-koimovie"],"confidence":"S","relation":"本人インタビューでMV撮影地として確認","currentStatus":"営業施設（営業時間・利用条件は訪問前に公式情報を確認）","access":"公共交通機関の場合は北総線・大町駅などからのアクセスを事前確認。駅から徒歩での移動距離・経路は地図サービスで確認してください。","nearest":"北総線 大町駅（周辺駅）","scene":"本人インタビューでMV撮影場所が大慶園と説明されています。施設内の個々のカット位置は未照合。","notes":"一般利用施設ですが、撮影当時と同じ設備・配置とは限りません。施設利用者の迷惑にならないようにし、撮影可否は施設ルールに従ってください。","sources":["koimovie-interview","daikeien-mapfan"],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=大慶園+千葉県市川市大町358","osm":"https://www.openstreetmap.org/?mlat=35.7632956&mlon=139.9697863#map=16/35.7632956/139.9697863"},
-  {"id":"hourinji","name":"嵐山 法輪寺","prefecture":"京都府","city":"京都市西京区嵐山虚空蔵山町","address":"京都府京都市西京区嵐山虚空蔵山町16","lat":35.009966,"lng":135.677273,"mapPrecision":"寺院代表点","region":"京都市内","kind":"寺院","shootingType":["公式クレジット","MV・メイキング区分未照合"],"workIds":["single-hirameki"],"confidence":"S","relation":"公式MVスタッフクレジットにSpecial Thanksとして記載","currentStatus":"参拝自由（行事・管理上の制限は現地案内に従う）","access":"阪急嵐山線「嵐山」駅から徒歩約5分（観光案内）","nearest":"阪急 嵐山駅","scene":"公式クレジットに寺院名あり。境内のどの場所・カットが撮影されたかは未照合。","notes":"同名の寺院が京都市内に複数あります。ここでは公式クレジットで示される嵐山の法輪寺を指します。参拝者の妨げにならないようにしてください。","sources":["hirameki-mv","kyoto-horinji"],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=嵐山+法輪寺+京都市西京区","osm":"https://www.openstreetmap.org/?mlat=35.009966&mlon=135.677273#map=17/35.009966/135.677273"},
-  {"id":"shinsetsu","name":"SHIN-SETSU","prefecture":"京都府","city":"京都市中京区","address":"京都府京都市中京区寺町通錦小路上ル円福寺前町277","region":"京都市内","kind":"カフェ","shootingType":["公式クレジット","MV・メイキング区分未照合"],"workIds":["single-hirameki"],"confidence":"S","relation":"公式MVスタッフクレジットにSpecial Thanksとして記載","currentStatus":"営業状況・営業時間は公式SNSで要確認","nearest":"阪急 京都河原町駅／地下鉄 京都市役所前駅周辺","scene":"公式クレジットに店名あり。店内・外観のどのカットかは未照合。","notes":"店舗の営業情報は変更されることがあります。訪問・撮影前に店舗の公式案内を確認してください。","sources":["hirameki-mv","shinsetsu-teramachi"],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=SHIN-SETSU+京都+寺町"},
-  {"id":"nazuna","name":"ガラス工房 nazuna 薺","prefecture":"京都府","city":"京都市上京区","address":"京都府京都市上京区十四軒町413-45（検索で確認できた所在地。現行営業・名称要確認）","region":"京都市内","kind":"ガラス工房","shootingType":["公式クレジット","MV・メイキング区分未照合"],"workIds":["single-hirameki"],"confidence":"S","relation":"公式MVスタッフクレジットにSpecial Thanksとして記載","currentStatus":"現行の営業状況・一般来訪可否は未確認","nearest":"最寄り駅・バス停は要確認","scene":"公式クレジットに工房名あり。撮影場所や体験場面との対応は未照合。","notes":"住所は施設検索結果をもとにした記録です。現行の営業・移転・一般来訪可否を確認できていないため、訪問前に連絡先・公式発信を確認してください。","sources":["hirameki-mv","nazuna-business"],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=ガラス工房+nazuna+薺+京都"},
-  {"id":"oharibako","name":"京都 おはりばこ","prefecture":"京都府","city":"京都市北区紫野下門前町","address":"京都府京都市北区紫野下門前町25","region":"京都市内","kind":"和装小物店","shootingType":["公式クレジット","MV・メイキング区分未照合"],"workIds":["single-hirameki"],"confidence":"S","relation":"公式MVスタッフクレジットにSpecial Thanksとして記載","currentStatus":"営業情報は公式サイトで要確認（公式店舗情報あり）","access":"市バス「大徳寺前」から徒歩約3分（公式案内）","nearest":"市バス 大徳寺前","scene":"公式クレジットに店名あり。店内・体験・メイキングのいずれに登場するかは未照合。","notes":"営業日・営業時間は変更される場合があります。店舗公式サイトで最新情報を確認してください。","sources":["hirameki-mv","oharibako-official"],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=京都おはりばこ+京都市北区紫野下門前町25"},
-  {"id":"aromic-kyoto","name":"AROMIC style 京都マルイ店（旧店舗）","prefecture":"京都府","city":"京都市下京区真町","address":"京都府京都市下京区真町68 京都マルイ2階（旧店舗所在地）","region":"京都市内","kind":"閉業店舗・旧商業施設","shootingType":["公式クレジット","MV・メイキング区分未照合"],"workIds":["single-hirameki"],"confidence":"S","relation":"公式MVスタッフクレジットにSpecial Thanksとして記載。旧店舗所在地は施設情報で確認","currentStatus":"閉店。京都マルイは2020年5月に閉店","nearest":"阪急 京都河原町駅","scene":"公式クレジットに店名あり。店舗が登場する映像・撮影時期は未照合。","notes":"現在の店舗として案内しないでください。旧店舗所在地の記録として保存しています。現地は旧商業施設の跡地・後継施設状況を確認してから訪問してください。","sources":["hirameki-mv","aromic-marui-official","aromic-closed"],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=京都マルイ+京都市下京区真町68"},
-  {"id":"kissaginza","name":"喫茶 銀座（閉業）","prefecture":"東京都","city":"渋谷区恵比寿南","address":"東京都渋谷区恵比寿南1-3-9 新井ビル1F（旧店舗住所）","region":"東京・渋谷・新宿・恵比寿","kind":"閉業喫茶店・旧ロケ候補","shootingType":["MV候補"],"workIds":["single-pasta"],"confidence":"U","relation":"MVとの関連は未確認。住所・閉業情報は外部店舗情報で確認","currentStatus":"2026年8月9日閉店。現在は営業していません","nearest":"JR・東京メトロ 恵比寿駅（旧店舗情報では徒歩数分）","scene":"『パスタ』MVとの関連候補。店内のカット・外観との一致は未照合。","notes":"閉業後も記録を残しています。現地で店舗営業・入店・店内撮影はできません。住所は旧店舗住所であり、現在のテナント状況は未確認です。","sources":["pasta-mv","kissaginza-closed","kissaginza-tabelog"],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=東京都渋谷区恵比寿南1-3-9+新井ビル"},
-  {"id":"tenseien","name":"箱根湯本温泉 天成園","prefecture":"神奈川県","city":"足柄下郡箱根町湯本","address":"神奈川県足柄下郡箱根町湯本682","lat":35.228616,"lng":139.094658,"mapPrecision":"施設代表点","region":"神奈川・箱根","kind":"温泉旅館・庭園","shootingType":["写真集候補"],"workIds":["photo-palette"],"confidence":"U","relation":"写真集候補地点。作品との関連は未確認","currentStatus":"営業施設。日帰り温泉・宿泊利用可。庭園見学条件は施設へ確認","access":"箱根登山鉄道 箱根湯本駅から徒歩約12分、または送迎シャトルバス（公式・観光案内で要確認）","nearest":"箱根登山線 箱根湯本駅","scene":"『palette～みく色さがし～』の候補。施設内のどのカットか未照合。","notes":"施設敷地内には玉簾の瀧・玉簾神社があります。宿泊・日帰り利用者以外の立入範囲や撮影ルールは事前に施設へ確認してください。","sources":["tenseien-official","hakone-tenseien"],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=天成園+箱根町湯本682","osm":"https://www.openstreetmap.org/?mlat=35.228616&mlon=139.094658#map=17/35.228616/139.094658"},
-  {"id":"tamadare-falls","name":"玉簾の瀧","prefecture":"神奈川県","city":"足柄下郡箱根町湯本","address":"神奈川県足柄下郡箱根町湯本682 天成園内","lat":35.229335,"lng":139.095025,"mapPrecision":"滝の代表点","region":"神奈川・箱根","kind":"滝・庭園","shootingType":["写真集候補"],"workIds":["photo-palette"],"confidence":"U","relation":"写真集候補地点。作品との関連は未確認","currentStatus":"天成園敷地内。庭園開放時間・悪天候時の閉鎖は公式・現地案内を確認","nearest":"箱根登山線 箱根湯本駅","scene":"『palette～みく色さがし～』候補。写真集カットとの照合は未確認。","notes":"個別地点の座標は滝の代表点です。敷地内の庭園開放状況に従ってください。","sources":["tamadare-navitime","tenseien-official"],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=玉簾の瀧+天成園"},
-  {"id":"tamadare-shrine","name":"玉簾神社","prefecture":"神奈川県","city":"足柄下郡箱根町湯本","address":"神奈川県足柄下郡箱根町湯本682 天成園庭園内","region":"神奈川・箱根","kind":"神社・庭園","shootingType":["写真集候補"],"workIds":["photo-palette"],"confidence":"U","relation":"写真集候補地点。作品との関連は未確認","currentStatus":"天成園敷地内。施設の立入条件に従う","nearest":"箱根登山線 箱根湯本駅","scene":"『palette～みく色さがし～』候補。写真集カットとの照合は未確認。","notes":"神社単独の測量位置は確認できていないため、地図ピンは施設内の概略位置です。","sources":["tenseien-official","hakone-tamadare"],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=玉簾神社+天成園"},
-  {"id":"amagi-tunnel","name":"旧天城トンネル（候補）","prefecture":"静岡県","city":"伊豆市湯ケ島・河津町境付近","address":"静岡県伊豆市湯ケ島・河津町境付近（撮影地点との関連未確認）","region":"静岡・伊豆半島","kind":"歴史的トンネル","shootingType":["MV候補"],"workIds":["single-mamorita"],"confidence":"U","relation":"ユーザー提示の候補。MV・メイキングとの対応未確認","currentStatus":"現地道路状況・車両通行条件を事前確認","nearest":"最寄り駅から離れており、公共交通・徒歩経路要確認","scene":"候補地点としての登録。撮影カットとの一致は未確認。","notes":"旧道は道幅・路面・通信状況などに注意が必要です。現在の道路規制・通行可能性を確認し、無理な訪問を避けてください。","sources":["amagi-tunnel-business"],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=旧天城トンネル+静岡県"},
-  {"id":"hosono-kogen","name":"稲取細野高原（候補）","prefecture":"静岡県","city":"賀茂郡東伊豆町稲取","address":"静岡県賀茂郡東伊豆町稲取（高原内の撮影位置未確認）","region":"静岡・伊豆半島","kind":"高原・草原","shootingType":["MV候補"],"workIds":["single-mamorita"],"confidence":"U","relation":"ユーザー提示の候補。撮影との対応未確認","currentStatus":"季節イベント・入山条件・駐車場の運用を事前確認","nearest":"伊豆急行 伊豆稲取駅（高原までの移動要確認）","scene":"草原の景色候補。撮影カットとの一致は未確認。","notes":"広い高原のため、撮影位置が特定できていません。","sources":["hosono-business"],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=稲取細野高原+静岡県"},
-  {"id":"imaihama-station","name":"今井浜海岸駅（候補）","prefecture":"静岡県","city":"賀茂郡河津町見高","address":"静岡県賀茂郡河津町見高（駅所在地）","region":"静岡・伊豆半島","kind":"駅・海岸エリア","shootingType":["MV候補"],"workIds":["single-mamorita"],"confidence":"U","relation":"ユーザー提示の候補。撮影との対応未確認","currentStatus":"駅・周辺の一般利用エリア","nearest":"伊豆急行 今井浜海岸駅","scene":"駅・海岸周辺の候補。個別カット未確認。","notes":"駅周辺・海岸のどの地点か不明です。","sources":[],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=今井浜海岸駅+静岡県"},
-  {"id":"perry-road","name":"下田・ペリーロード（候補）","prefecture":"静岡県","city":"下田市三丁目","address":"静岡県下田市三丁目周辺","region":"静岡・伊豆半島","kind":"歴史的町並み","shootingType":["MV候補"],"workIds":["single-mamorita"],"confidence":"U","relation":"ユーザー提示の候補。撮影との対応未確認","currentStatus":"一般道路・店舗前は各施設の営業・私有地ルールに従う","nearest":"伊豆急行 伊豆急下田駅","scene":"町並み候補。該当カット未照合。","notes":"店舗入口や住宅前で立ち止まる際は通行の妨げにならないようにしてください。","sources":[],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=ペリーロード+静岡県下田市"},
-  {"id":"pepe-izu","name":"PEPE（伊豆・候補）","prefecture":"静岡県","city":"未確認","address":"所在地未確認","region":"静岡・伊豆半島","kind":"店舗候補","shootingType":["MV・メイキング候補"],"workIds":["single-mamorita"],"confidence":"U","relation":"店名候補のみ。店舗の特定も未了","currentStatus":"未確認","scene":"撮影地としての根拠・同名店舗の識別が必要。","notes":"誤った店舗へ誘導しないため住所・座標は掲載していません。","sources":[],"lastChecked":"2026-12-08"},
-  {"id":"ryugu-cave","name":"竜宮窟（候補）","prefecture":"静岡県","city":"下田市田牛","address":"静岡県下田市田牛（撮影との関連未確認）","region":"静岡・伊豆半島","kind":"海食洞・自然景観","shootingType":["MV候補"],"workIds":["single-mamorita"],"confidence":"U","relation":"ユーザー提示の候補。撮影との対応未確認","currentStatus":"現地の安全案内・立入条件に従う","nearest":"伊豆急下田駅からバス・車等の経路を確認","scene":"洞窟・海岸景観の候補。該当カット未照合。","notes":"崖・洞窟周辺は落石や波に注意してください。","sources":[],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=竜宮窟+静岡県下田市"},
-  {"id":"izukyu-shimoda","name":"伊豆急下田駅（候補）","prefecture":"静岡県","city":"下田市東本郷","address":"静岡県下田市東本郷1丁目","lat":34.67969,"lng":138.944285,"mapPrecision":"駅代表点","region":"静岡・伊豆半島","kind":"駅","shootingType":["MV候補"],"workIds":["single-mamorita"],"confidence":"U","relation":"ユーザー提示の候補。駅構内・周辺カット未確認","currentStatus":"鉄道駅・一般利用","nearest":"伊豆急行 伊豆急下田駅","scene":"駅・駅周辺の候補。該当カット未照合。","notes":"作品との関連が未確認の候補地点です。","sources":["shimoda-station-mapfan"],"lastChecked":"2026-12-08","googleMaps":"https://www.google.com/maps/search/?api=1&query=伊豆急下田駅+静岡県下田市"},
-  {"id":"yamanakako-area","name":"山中湖周辺（地域情報）","prefecture":"山梨県","city":"南都留郡山中湖村周辺","address":"山梨県山中湖村周辺（撮影地点未特定）","region":"山梨・山中湖","kind":"湖畔・森林（地域）","shootingType":["MV候補"],"workIds":["single-kokou"],"confidence":"C","relation":"湖畔撮影は本人インタビューで確認。山中湖との一致は未確認","currentStatus":"地域のみ・地点未特定","nearest":"最寄り駅・路線バス等は目的地点特定後に確認","scene":"湖畔・洋館風景がMVに登場。場所の固有名は確認できていません。","notes":"山中湖の一点にピンを置くと誤認を招くため、地図には掲載していません。","sources":["kokou-interview"],"lastChecked":"2026-12-08"},
-  {"id":"guam-area","name":"グアム（撮影地域）","prefecture":"海外","city":"グアム","address":"グアム（個別撮影地点未特定）","region":"グアム","kind":"海岸・街並み（地域）","shootingType":["写真集"],"workIds":["photo-mujaki"],"confidence":"C","relation":"本人ブログ・インタビューで撮影地域確認","currentStatus":"地域のみ・地点未特定","scene":"自然・海・街並みなど複数のロケーション。各地点は不明。","notes":"島内の特定地点にピンは置いていません。","sources":["mujaki-blog","mujaki-interview"],"lastChecked":"2026-12-08"},
-  {"id":"tanegashima-area","name":"種子島（撮影地域）","prefecture":"鹿児島県","city":"熊毛郡中種子町・南種子町ほか","address":"鹿児島県種子島（個別撮影地点未特定）","region":"鹿児島・種子島","kind":"海岸・島内各所（地域）","shootingType":["写真集","メイキング"],"workIds":["photo-sheer"],"confidence":"C","relation":"出版社・本人インタビュー・公式VLOGで撮影地域確認","currentStatus":"地域のみ・地点未特定","scene":"海岸・島内風景の詳細地点はVLOG・写真集カットごとに照合が必要。","notes":"島全体を指す地域情報です。個別の海岸として表示していません。","sources":["sheer-shogakukan","sheer-oricon","sheer-vlog-tanegashima"],"lastChecked":"2026-12-08"},
-  {"id":"ito-area","name":"静岡県伊東市（撮影地域）","prefecture":"静岡県","city":"伊東市","address":"静岡県伊東市（個別撮影地点未特定）","region":"静岡・伊豆半島","kind":"街・店舗・海岸（地域）","shootingType":["写真集","メイキング"],"workIds":["photo-sheer"],"confidence":"C","relation":"本人インタビュー・公式VLOGで撮影地域確認","currentStatus":"地域のみ・地点未特定","nearest":"伊東駅（個別撮影場所は不明）","scene":"本人が伊東編VLOGで撮影の様子を公開。スイートハウスわかばは候補情報に留め、撮影店と断定しません。","notes":"喫茶店候補のスイートハウスわかばは、写真集カットとの一致を確認できていないため地点登録していません。","sources":["sheer-oricon","sheer-vlog-ito"],"lastChecked":"2026-12-08"},
-  {"id":"39rpm-coast","name":"海岸（39rpm限定盤ジャケット撮影地域）","prefecture":"未確認","city":"未確認","address":"海岸名・所在地未確認","region":"39rpm・撮影地未特定","kind":"海岸・フォトブック","shootingType":["ジャケット","フォトブック"],"workIds":["album-39rpm","photo-39rpm-book"],"confidence":"U","relation":"公式SNSで「ロケ地は海」と確認。海岸名・地域は不明","currentStatus":"場所未特定","scene":"39rpm限定盤ジャケット・付属フォトブックの海辺の撮影。『rotate』MVの撮影地とは別情報として扱う。","notes":"海岸の地域名・緯度経度は未確認のため地図に表示しません。","sources":["39rpm-official-post","39rpm-official-discography"],"lastChecked":"2026-12-08"}
+  {
+    "id": "miura-kurosaki",
+    "name": "黒崎の鼻",
+    "prefecture": "神奈川県",
+    "city": "三浦市初声町下宮田",
+    "region": "神奈川・三浦半島",
+    "address": "神奈川県三浦市初声町下宮田",
+    "station": "京浜急行バス「宮田」バス停",
+    "access": "バス停から徒歩約18分（観光協会案内）",
+    "type": [
+      "MV候補"
+    ],
+    "works": [
+      "awato-berubenu"
+    ],
+    "confidence": "B",
+    "status": "自然地形・屋外",
+    "relation": "ファン巡礼候補。海岸・草地の景観が作品映像と関連づけられていますが、カット単位の照合は未完了。",
+    "lat": 35.179051,
+    "lng": 139.637981,
+    "pinNote": "地形の代表点。撮影カット位置を示すものではありません。",
+    "accessibility": "海岸・草地。足元が不安定な箇所があり、私有地・農道への立入りに注意。駐車場・トイレなしとの観光案内あり。",
+    "sourceIds": [
+      "miura-guide",
+      "miura-map"
+    ],
+    "lastChecked": "2026-12-08",
+    "notes": "訪問時は現地の通行・農作業の妨げにならないこと。夜間や荒天時は避けてください。",
+    "image": null,
+    "visitStatus": "public"
+  },
+  {
+    "id": "shibuya-area",
+    "name": "渋谷駅周辺（高架下・階段・トンネル候補）",
+    "prefecture": "東京都",
+    "city": "渋谷区",
+    "region": "東京・渋谷・新宿・恵比寿",
+    "address": "東京都渋谷区 渋谷駅周辺（個別地点未特定）",
+    "station": "渋谷駅",
+    "access": "駅周辺。個別カットの地点・出口は未特定。",
+    "type": [
+      "MV候補"
+    ],
+    "works": [
+      "shocking-blue"
+    ],
+    "confidence": "C",
+    "status": "景観変化あり・要照合",
+    "relation": "ファン調査で高架下・階段・トンネルの候補が挙がっています。再開発により撮影当時と景観が異なる可能性があります。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "場所を特定できていないため、巡礼地点としての案内は未確定。",
+    "sourceIds": [
+      "official-discography"
+    ],
+    "lastChecked": "2026-12-08",
+    "notes": "現段階では渋谷駅周辺という地域情報のみ。特定の高架・階段へ誘導しません。",
+    "image": null,
+    "visitStatus": "public"
+  },
+  {
+    "id": "accord-shinjuku",
+    "name": "アコード新宿ビル（屋上候補）",
+    "prefecture": "東京都",
+    "city": "新宿区",
+    "region": "東京・渋谷・新宿・恵比寿",
+    "address": "東京都新宿区（番地未確認）",
+    "station": "未確認",
+    "access": "所在地・撮影カットを追加確認中。",
+    "type": [
+      "MV候補"
+    ],
+    "works": [
+      "shocking-blue"
+    ],
+    "confidence": "U",
+    "status": "一般立入不可（屋上）",
+    "relation": "ファン候補情報。屋上は一般立入不可として扱い、撮影場所としての確証も未確認。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "屋上等の非公開エリアへ立ち入らないでください。",
+    "sourceIds": [],
+    "lastChecked": "2026-12-08",
+    "notes": "建物の外観確認を目的とする場合も、施設・居住者の迷惑にならないようにしてください。",
+    "image": null,
+    "visitStatus": "restricted"
+  },
+  {
+    "id": "amagi-tunnel",
+    "name": "旧天城トンネル",
+    "prefecture": "静岡県",
+    "city": "伊豆市",
+    "region": "静岡・伊豆半島",
+    "address": "静岡県伊豆市湯ケ島（旧天城トンネル）",
+    "station": "修善寺駅（バス等。詳細経路要確認）",
+    "access": "公共交通・徒歩・車いずれも現地道路状況を要確認。",
+    "type": [
+      "MV候補",
+      "メイキング候補"
+    ],
+    "works": [
+      "mamoritai"
+    ],
+    "confidence": "B",
+    "status": "文化財・屋外",
+    "relation": "伊豆半島の候補地点。MV・ジャケット・メイキングのどの場面に対応するか未確認。",
+    "lat": 34.830892,
+    "lng": 138.934782,
+    "pinNote": "トンネル周辺の代表点。撮影カット位置は未確認。",
+    "accessibility": "山間部の道路・歩道状況、車両規制、工事情報を訪問前に確認。",
+    "sourceIds": [
+      "izu-guide",
+      "amagi-city",
+      "amagi-map"
+    ],
+    "lastChecked": "2026-12-08",
+    "notes": "トンネル内外で安全に配慮し、車道上で撮影しないでください。",
+    "image": null,
+    "visitStatus": "public"
+  },
+  {
+    "id": "hosono-kogen",
+    "name": "細野高原",
+    "prefecture": "静岡県",
+    "city": "賀茂郡東伊豆町",
+    "region": "静岡・伊豆半島",
+    "address": "静岡県賀茂郡東伊豆町稲取 細野高原",
+    "station": "伊豆稲取駅（現地交通要確認）",
+    "access": "駅から距離があるため、シーズン運行・交通手段を事前確認。",
+    "type": [
+      "MV候補",
+      "ジャケット候補"
+    ],
+    "works": [
+      "mamoritai"
+    ],
+    "confidence": "U",
+    "status": "屋外・季節により利用条件あり",
+    "relation": "伊豆半島の候補として挙がっていますが、作品の撮影場所である根拠は未確認。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "草原の保全・入山期間・駐車場等の現行ルールを公式案内で確認。",
+    "sourceIds": [
+      "izu-guide"
+    ],
+    "lastChecked": "2026-12-08",
+    "notes": "作品との関連が未確定の候補。",
+    "image": null,
+    "visitStatus": "unknown"
+  },
+  {
+    "id": "imaihama-station",
+    "name": "今井浜海岸駅",
+    "prefecture": "静岡県",
+    "city": "賀茂郡河津町",
+    "region": "静岡・伊豆半島",
+    "address": "静岡県賀茂郡河津町見高",
+    "station": "今井浜海岸駅",
+    "access": "駅そのもの。",
+    "type": [
+      "MV候補"
+    ],
+    "works": [
+      "mamoritai"
+    ],
+    "confidence": "U",
+    "status": "駅・一般利用可",
+    "relation": "候補地点として挙がっています。作品内の登場場面は未確認。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "駅利用者の通行を妨げないこと。",
+    "sourceIds": [
+      "izu-guide"
+    ],
+    "lastChecked": "2026-12-08",
+    "notes": "作品との関連を確認するまで地図ピンは表示しません。",
+    "image": null,
+    "visitStatus": "public"
+  },
+  {
+    "id": "perry-road",
+    "name": "ペリーロード",
+    "prefecture": "静岡県",
+    "city": "下田市",
+    "region": "静岡・伊豆半島",
+    "address": "静岡県下田市三丁目周辺",
+    "station": "伊豆急下田駅",
+    "access": "駅から徒歩圏。正確な起点・経路は現地案内を確認。",
+    "type": [
+      "MV候補"
+    ],
+    "works": [
+      "mamoritai"
+    ],
+    "confidence": "U",
+    "status": "街路・一般通行",
+    "relation": "候補地点として挙がっています。作品内のカット対応は未確認。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "生活道路・店舗前では通行と営業の妨げにならないようにしてください。",
+    "sourceIds": [
+      "izu-guide"
+    ],
+    "lastChecked": "2026-12-08",
+    "notes": "候補地点。",
+    "image": null,
+    "visitStatus": "public"
+  },
+  {
+    "id": "pepe-shimoda",
+    "name": "PEPE（下田・候補）",
+    "prefecture": "静岡県",
+    "city": "下田市",
+    "region": "静岡・伊豆半島",
+    "address": "静岡県下田市（詳細住所未確認）",
+    "station": "未確認",
+    "access": "店舗の現存・所在地を含め追加確認が必要。",
+    "type": [
+      "メイキング候補"
+    ],
+    "works": [
+      "mamoritai"
+    ],
+    "confidence": "U",
+    "status": "営業状況未確認",
+    "relation": "候補名のみ。作品内の登場場面・現在の店舗情報とも未確認。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "所在地・営業状況が確認できるまで訪問先として扱わないでください。",
+    "sourceIds": [],
+    "lastChecked": "2026-12-08",
+    "notes": "同名店舗との混同に注意。",
+    "image": null,
+    "visitStatus": "unknown"
+  },
+  {
+    "id": "ryugu-cave",
+    "name": "竜宮窟",
+    "prefecture": "静岡県",
+    "city": "下田市",
+    "region": "静岡・伊豆半島",
+    "address": "静岡県下田市田牛",
+    "station": "伊豆急下田駅（バス・徒歩等要確認）",
+    "access": "現地の遊歩道・見学ルールを要確認。",
+    "type": [
+      "MV候補",
+      "ジャケット候補"
+    ],
+    "works": [
+      "mamoritai"
+    ],
+    "confidence": "U",
+    "status": "自然景勝地",
+    "relation": "候補地点として挙がっていますが、作品との関連は未確認。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "崩落・立入規制・荒天時の安全情報を現地案内で確認。",
+    "sourceIds": [
+      "izu-guide"
+    ],
+    "lastChecked": "2026-12-08",
+    "notes": "候補地点。",
+    "image": null,
+    "visitStatus": "public"
+  },
+  {
+    "id": "izukyu-shimoda",
+    "name": "伊豆急下田駅",
+    "prefecture": "静岡県",
+    "city": "下田市",
+    "region": "静岡・伊豆半島",
+    "address": "静岡県下田市東本郷一丁目",
+    "station": "伊豆急下田駅",
+    "access": "駅構内・駅前。",
+    "type": [
+      "MV候補"
+    ],
+    "works": [
+      "mamoritai"
+    ],
+    "confidence": "U",
+    "status": "駅・一般利用可",
+    "relation": "候補として挙がっていますが、具体的な撮影カットは未確認。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "駅構内では鉄道事業者の撮影・通行ルールに従うこと。",
+    "sourceIds": [
+      "izu-guide"
+    ],
+    "lastChecked": "2026-12-08",
+    "notes": "候補地点。",
+    "image": null,
+    "visitStatus": "public"
+  },
+  {
+    "id": "daikeien",
+    "name": "大慶園",
+    "prefecture": "千葉県",
+    "city": "市川市大町",
+    "region": "千葉・市川",
+    "address": "千葉県市川市大町358",
+    "station": "北総線 大町駅（徒歩距離は経路要確認）",
+    "access": "公共交通でのアクセス・送迎等は訪問前に施設公式情報を確認。",
+    "type": [
+      "MV"
+    ],
+    "works": [
+      "koi-wa-movie"
+    ],
+    "confidence": "S",
+    "status": "営業施設・利用条件要確認",
+    "relation": "インタビューで『恋はMovie』MVの撮影場所として言及されています。施設内の個別撮影場所・現在の利用可否は未確認。",
+    "lat": 35.7632956,
+    "lng": 139.9697863,
+    "pinNote": "施設代表点。施設内の撮影エリアを示すものではありません。",
+    "accessibility": "施設利用者向けの施設です。撮影・見学のみの入場可否や営業時間は必ず施設に確認してください。",
+    "sourceIds": [
+      "daikeien-interview",
+      "daikeien-map"
+    ],
+    "lastChecked": "2026-12-08",
+    "notes": "無断撮影・営業妨害を避け、施設のルールに従ってください。",
+    "image": null,
+    "visitStatus": "restricted"
+  },
+  {
+    "id": "hourinji",
+    "name": "嵐山 法輪寺",
+    "prefecture": "京都府",
+    "city": "京都市西京区",
+    "region": "京都市内",
+    "address": "京都府京都市西京区嵐山虚空蔵山町16",
+    "station": "阪急嵐山駅",
+    "access": "阪急嵐山駅から徒歩約5分（京都府観光連盟案内）。",
+    "type": [
+      "公式クレジット"
+    ],
+    "works": [
+      "hirameki-heartbeat"
+    ],
+    "confidence": "U",
+    "status": "寺院・拝観自由（案内要確認）",
+    "relation": "『閃きハートビート』MV関連クレジットに名前があります。Special Thanks等のクレジットは撮影地の確証とは区別し、個別カットへの登場は未確認です。",
+    "lat": 35.009966,
+    "lng": 135.677273,
+    "pinNote": "寺院の代表点。MV撮影カットの位置を示すものではありません。",
+    "accessibility": "参拝マナーを守り、三脚・撮影等は寺院のルールに従ってください。",
+    "sourceIds": [
+      "kyoto-hourinji",
+      "hourinji-map"
+    ],
+    "lastChecked": "2026-12-08",
+    "notes": "同名の円町・法輪寺（だるま寺）と間違えないようにしてください。",
+    "image": null,
+    "visitStatus": "public"
+  },
+  {
+    "id": "shin-setsu",
+    "name": "SHIN-SETSU",
+    "prefecture": "京都府",
+    "city": "京都市中京区（所在地要再確認）",
+    "region": "京都市内",
+    "address": "京都府京都市（番地・現営業状況は要再確認）",
+    "station": "未確認",
+    "access": "最新の営業・移転情報を確認してください。",
+    "type": [
+      "公式クレジット"
+    ],
+    "works": [
+      "hirameki-heartbeat"
+    ],
+    "confidence": "U",
+    "status": "現状未確認",
+    "relation": "MV関連クレジットに店名があります。撮影場所・現在の店舗情報を確認中。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "現在の所在地・営業状況が確認できるまで訪問を前提としないでください。",
+    "sourceIds": [],
+    "lastChecked": "2026-12-08",
+    "notes": "住所を推測で掲載しません。",
+    "image": null,
+    "visitStatus": "unknown"
+  },
+  {
+    "id": "nazuna",
+    "name": "ガラス工房 nazuna 薺",
+    "prefecture": "京都府",
+    "city": "京都市（所在地要確認）",
+    "region": "京都市内",
+    "address": "京都府京都市（番地未確認）",
+    "station": "未確認",
+    "access": "現在の所在地・営業状況は要確認。",
+    "type": [
+      "公式クレジット"
+    ],
+    "works": [
+      "hirameki-heartbeat"
+    ],
+    "confidence": "U",
+    "status": "現状未確認",
+    "relation": "MV関連クレジットに名前がありますが、本編の撮影カットとの対応・現在の営業状況は未確認。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "住所・営業情報未確認。訪問前に事業者の現行情報を確認してください。",
+    "sourceIds": [],
+    "lastChecked": "2026-12-08",
+    "notes": "公式クレジット掲載と撮影地確定は同義ではありません。",
+    "image": null,
+    "visitStatus": "unknown"
+  },
+  {
+    "id": "oharibako",
+    "name": "おはりばこ",
+    "prefecture": "京都府",
+    "city": "京都市（所在地要確認）",
+    "region": "京都市内",
+    "address": "京都府京都市（番地未確認）",
+    "station": "未確認",
+    "access": "店舗の移転・営業情報を要確認。",
+    "type": [
+      "公式クレジット"
+    ],
+    "works": [
+      "hirameki-heartbeat"
+    ],
+    "confidence": "U",
+    "status": "現状未確認",
+    "relation": "MV関連クレジットに名前があります。撮影カットとの対応・現在の所在地は未確認。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "訪問前に現行の店舗所在地・営業状況を確認してください。",
+    "sourceIds": [],
+    "lastChecked": "2026-12-08",
+    "notes": "現行所在地の裏付けがないため地図表示しません。",
+    "image": null,
+    "visitStatus": "unknown"
+  },
+  {
+    "id": "aromic-kyoto",
+    "name": "旧AROMIC style 京都マルイ店",
+    "prefecture": "京都府",
+    "city": "京都市下京区",
+    "region": "京都市内",
+    "address": "京都府京都市下京区四条通河原町東入真町68（京都マルイ旧所在地）",
+    "station": "阪急京都河原町駅",
+    "access": "旧店舗の記録地点。現在の店舗ではありません。",
+    "type": [
+      "公式クレジット"
+    ],
+    "works": [
+      "hirameki-heartbeat"
+    ],
+    "confidence": "U",
+    "status": "旧店舗・営業終了",
+    "relation": "MV関連クレジットに名前があります。旧店舗の所在地・撮影場面の正確な関係は未確認。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "旧店舗は現存営業店として案内しません。建物への立入り・撮影は現在の管理者ルールに従うこと。",
+    "sourceIds": [],
+    "lastChecked": "2026-12-08",
+    "notes": "旧京都マルイ店の記録。現在のAROMIC style店舗と混同しないでください。",
+    "image": null,
+    "visitStatus": "closed"
+  },
+  {
+    "id": "yamanakako-area",
+    "name": "山中湖周辺（森林・湖畔候補）",
+    "prefecture": "山梨県",
+    "city": "南都留郡山中湖村",
+    "region": "山梨・山中湖",
+    "address": "山梨県南都留郡山中湖村（個別地点未特定）",
+    "station": "富士山駅等からバス（行先により異なる）",
+    "access": "撮影地の位置・アクセスは未特定。",
+    "type": [
+      "MV推定"
+    ],
+    "works": [
+      "kokou-no-hikari"
+    ],
+    "confidence": "C",
+    "status": "地域情報のみ",
+    "relation": "ファンによる山中湖周辺の推定情報。湖畔・森林のどこかは確定していません。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "特定地点が不明のため現地案内はできません。",
+    "sourceIds": [],
+    "lastChecked": "2026-12-08",
+    "notes": "河口湖周辺の撮影用施設等と混同しないこと。",
+    "image": null,
+    "visitStatus": "unknown"
+  },
+  {
+    "id": "kissa-ginza",
+    "name": "喫茶銀座（閉業・跡地記録）",
+    "prefecture": "東京都",
+    "city": "渋谷区恵比寿南",
+    "region": "東京・渋谷・新宿・恵比寿",
+    "address": "東京都渋谷区恵比寿南1-3-9 新井ビル1F",
+    "station": "JR・東京メトロ 恵比寿駅",
+    "access": "恵比寿駅から徒歩約2〜3分（店舗情報記載）。",
+    "type": [
+      "MV候補"
+    ],
+    "works": [
+      "pasta"
+    ],
+    "confidence": "U",
+    "status": "2026年8月9日閉店（作品との関連は未確認）",
+    "relation": "店舗の住所・閉店情報は確認できます。一方、『パスタ』MVの撮影地としての対応は別途確証が必要なためUとしています。",
+    "lat": null,
+    "lng": null,
+    "pinNote": "住所は確認済みですが、地図座標の確認ができていないためピンを置いていません。",
+    "accessibility": "閉業済み。店内には入れません。跡地周辺での撮影・滞留は建物利用者や通行人に配慮してください。",
+    "sourceIds": [
+      "kissa-tabelog",
+      "kissa-closure"
+    ],
+    "lastChecked": "2026-12-08",
+    "notes": "旧店舗の記録を削除せず保持。撮影当時の店舗内装画像は無断転載しません。",
+    "image": null,
+    "visitStatus": "closed"
+  },
+  {
+    "id": "tenseien",
+    "name": "天成園",
+    "prefecture": "神奈川県",
+    "city": "足柄下郡箱根町",
+    "region": "神奈川・箱根",
+    "address": "神奈川県足柄下郡箱根町湯本682",
+    "station": "箱根湯本駅",
+    "access": "箱根湯本駅から徒歩約12分（箱根ナビ案内）。",
+    "type": [
+      "写真集候補"
+    ],
+    "works": [
+      "palette"
+    ],
+    "confidence": "U",
+    "status": "営業施設・敷地内施設は利用条件あり",
+    "relation": "『palette～みく色さがし～』の候補として挙がっています。施設内のどの場所が写真集に掲載されたかは未照合。",
+    "lat": 35.228616,
+    "lng": 139.094658,
+    "pinNote": "施設代表点。撮影カット位置を示すものではありません。",
+    "accessibility": "宿泊・日帰り利用等の条件、庭園への立入り・撮影可否を公式サイトで確認。",
+    "sourceIds": [
+      "tenseien-official",
+      "hakone-tamadare",
+      "tenseien-map"
+    ],
+    "lastChecked": "2026-12-08",
+    "notes": "敷地内の利用可能範囲・撮影規則に従ってください。",
+    "image": null,
+    "visitStatus": "restricted"
+  },
+  {
+    "id": "tamadare-shrine",
+    "name": "玉簾神社",
+    "prefecture": "神奈川県",
+    "city": "足柄下郡箱根町",
+    "region": "神奈川・箱根",
+    "address": "神奈川県足柄下郡箱根町湯本682 天成園敷地内",
+    "station": "箱根湯本駅",
+    "access": "天成園敷地内。敷地利用条件を確認。",
+    "type": [
+      "写真集候補"
+    ],
+    "works": [
+      "palette"
+    ],
+    "confidence": "U",
+    "status": "施設敷地内・利用条件あり",
+    "relation": "写真集の撮影候補として挙がっていますが、掲載カットとの照合は未確認。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "天成園の案内に従い、参拝・撮影ルールを守ってください。",
+    "sourceIds": [
+      "tenseien-official"
+    ],
+    "lastChecked": "2026-12-08",
+    "notes": "同施設敷地内の独立した地点記録。",
+    "image": null,
+    "visitStatus": "restricted"
+  },
+  {
+    "id": "tamadare-falls",
+    "name": "玉簾の瀧",
+    "prefecture": "神奈川県",
+    "city": "足柄下郡箱根町",
+    "region": "神奈川・箱根",
+    "address": "神奈川県足柄下郡箱根町湯本682 天成園内",
+    "station": "箱根湯本駅",
+    "access": "箱根湯本駅から徒歩約12分（箱根ナビ案内）。",
+    "type": [
+      "写真集候補"
+    ],
+    "works": [
+      "palette"
+    ],
+    "confidence": "U",
+    "status": "天成園敷地内・見学時間あり",
+    "relation": "写真集の撮影候補として挙がっていますが、掲載カットとの照合は未確認。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "天成園の現行案内に従ってください。",
+    "sourceIds": [
+      "hakone-tamadare",
+      "tenseien-official"
+    ],
+    "lastChecked": "2026-12-08",
+    "notes": "滝の場所・施設情報は確認できますが、作品との関連は未確認。",
+    "image": null,
+    "visitStatus": "restricted"
+  },
+  {
+    "id": "tamadarean",
+    "name": "たまだれ庵",
+    "prefecture": "神奈川県",
+    "city": "足柄下郡箱根町",
+    "region": "神奈川・箱根",
+    "address": "神奈川県足柄下郡箱根町湯本682 天成園内",
+    "station": "箱根湯本駅",
+    "access": "天成園敷地内。",
+    "type": [
+      "写真集候補"
+    ],
+    "works": [
+      "palette"
+    ],
+    "confidence": "U",
+    "status": "施設内店舗・営業状況要確認",
+    "relation": "候補名として登録。写真集との対応は未確認。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "施設・店舗の最新営業情報を確認してください。",
+    "sourceIds": [
+      "tenseien-official"
+    ],
+    "lastChecked": "2026-12-08",
+    "notes": "同敷地内の別地点。",
+    "image": null,
+    "visitStatus": "restricted"
+  },
+  {
+    "id": "guam-area",
+    "name": "グアム（撮影地域）",
+    "prefecture": "海外",
+    "city": "グアム",
+    "region": "グアム",
+    "address": "Guam（個別地点未特定）",
+    "station": "—",
+    "access": "個別撮影地点は未特定。",
+    "type": [
+      "写真集"
+    ],
+    "works": [
+      "mujaki"
+    ],
+    "confidence": "C",
+    "status": "地域情報のみ",
+    "relation": "『むじゃき。』の撮影地域としてグアムが挙がっています。個別の海岸・街並みは未確認。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "個別地点未特定のため訪問案内なし。",
+    "sourceIds": [],
+    "lastChecked": "2026-12-08",
+    "notes": "島全体を代表する不正確なピンは置きません。",
+    "image": null,
+    "visitStatus": "unknown"
+  },
+  {
+    "id": "tanegashima-area",
+    "name": "種子島（撮影地域）",
+    "prefecture": "鹿児島県",
+    "city": "熊毛郡（種子島）",
+    "region": "鹿児島・種子島",
+    "address": "鹿児島県熊毛郡（個別地点未特定）",
+    "station": "—",
+    "access": "撮影地点未特定。",
+    "type": [
+      "写真集"
+    ],
+    "works": [
+      "sheer"
+    ],
+    "confidence": "C",
+    "status": "地域情報のみ",
+    "relation": "『Sheer』の撮影地域として種子島が挙がっています。個別撮影地は未確認。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "個別地点未特定。",
+    "sourceIds": [],
+    "lastChecked": "2026-12-08",
+    "notes": "島の代表座標を撮影地として表示しません。",
+    "image": null,
+    "visitStatus": "unknown"
+  },
+  {
+    "id": "ito-area",
+    "name": "伊東市（撮影地域候補）",
+    "prefecture": "静岡県",
+    "city": "伊東市",
+    "region": "静岡・伊豆半島",
+    "address": "静岡県伊東市（個別地点未特定）",
+    "station": "伊東駅",
+    "access": "個別撮影地点未特定。",
+    "type": [
+      "写真集候補"
+    ],
+    "works": [
+      "sheer"
+    ],
+    "confidence": "C",
+    "status": "地域情報のみ",
+    "relation": "『Sheer』の撮影地域として伊東市が挙がっています。個別地点は未特定。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "個別地点未特定。",
+    "sourceIds": [],
+    "lastChecked": "2026-12-08",
+    "notes": "市全体を正確な撮影地点としてピン表示しません。",
+    "image": null,
+    "visitStatus": "unknown"
+  },
+  {
+    "id": "sweet-house-wakaba",
+    "name": "スイートハウスわかば（候補）",
+    "prefecture": "静岡県",
+    "city": "伊東市",
+    "region": "静岡・伊豆半島",
+    "address": "静岡県伊東市中央町6-4（店舗住所候補・現況要確認）",
+    "station": "伊東駅",
+    "access": "現行営業・アクセスは店舗の最新情報を確認。",
+    "type": [
+      "写真集候補"
+    ],
+    "works": [
+      "sheer"
+    ],
+    "confidence": "U",
+    "status": "営業状況・作品との関連を要確認",
+    "relation": "『Sheer』の候補店舗として名前が挙がっていますが、撮影店舗と確定していません。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "撮影地と確定していない候補です。",
+    "sourceIds": [],
+    "lastChecked": "2026-12-08",
+    "notes": "店名・住所が一致しても撮影地の証拠にはなりません。",
+    "image": null,
+    "visitStatus": "unknown"
+  },
+  {
+    "id": "39rpm-coast",
+    "name": "海岸（39rpm付属フォトブック／rotate関連候補）",
+    "prefecture": "未確認",
+    "city": "未確認",
+    "region": "地域未確認",
+    "address": "撮影地域・海岸名とも未確認",
+    "station": "未確認",
+    "access": "所在地が特定されていません。",
+    "type": [
+      "MV候補",
+      "フォトブック"
+    ],
+    "works": [
+      "39rpm",
+      "39rpm-booklet"
+    ],
+    "confidence": "U",
+    "status": "調査中",
+    "relation": "海岸での撮影情報がありますが、どの海岸か・MVとフォトブックのどちらのカットか未確認。",
+    "lat": null,
+    "lng": null,
+    "accessibility": "訪問先として案内できる段階ではありません。",
+    "sourceIds": [
+      "39rpm-official"
+    ],
+    "lastChecked": "2026-12-08",
+    "notes": "「rotate」MV撮影地の特定には映像カット・公式資料・ファン検証の追加照合が必要です。",
+    "image": null,
+    "visitStatus": "unknown"
+  }
 ]
