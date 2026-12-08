@@ -1,0 +1,328 @@
+[
+  {
+    "id": "single-awa",
+    "category": "single",
+    "name": "泡とベルベーヌ",
+    "releaseDate": "2016-10-12",
+    "track": "泡とベルベーヌ",
+    "description": "1stシングル。MVの屋外風景に関する候補として、神奈川県三浦市・黒崎の鼻が挙がっています。撮影地点そのものの確定は未了です。",
+    "locationIds": [
+      "kurosaki-hana"
+    ],
+    "officialUrl": "https://columbia.jp/artist-info/itomiku/discography/single.html",
+    "videoUrl": "https://www.youtube.com/results?search_query=伊藤美来+泡とベルベーヌ+MV",
+    "status": "一部調査中"
+  },
+  {
+    "id": "single-shocking",
+    "category": "single",
+    "name": "Shocking Blue",
+    "releaseDate": "2017-05-03",
+    "track": "Shocking Blue",
+    "description": "2ndシングル。渋谷周辺・高架下・階段・トンネル、新宿のアコード新宿ビル屋上などの候補情報がありますが、地点とカットの照合は未確認です。屋上は一般立入不可として扱います。",
+    "locationIds": [
+      "shibuya-area",
+      "accord-shinjuku"
+    ],
+    "officialUrl": "https://columbia.jp/artist-info/itomiku/discography/single.html",
+    "videoUrl": "https://www.youtube.com/results?search_query=伊藤美来+Shocking+Blue+MV",
+    "status": "調査中"
+  },
+  {
+    "id": "single-mamorita",
+    "category": "single",
+    "name": "守りたいもののために",
+    "releaseDate": "2018-02-21",
+    "track": "守りたいもののために",
+    "description": "3rdシングル。伊豆半島の複数候補が挙がっています。MV・ジャケット・メイキングのどの映像に登場するかは地点ごとに未照合です。",
+    "locationIds": [
+      "amagi-tunnel",
+      "hosono-kogen",
+      "imaihama-station",
+      "perry-road",
+      "pepe-izu",
+      "ryugu-cave",
+      "izukyu-shimoda"
+    ],
+    "officialUrl": "https://columbia.jp/itomiku/discography/COZC-1418.html",
+    "videoUrl": "https://www.youtube.com/results?search_query=伊藤美来+守りたいもののために+MV",
+    "status": "候補地点を調査中"
+  },
+  {
+    "id": "single-koimovie",
+    "category": "single",
+    "name": "恋はMovie",
+    "releaseDate": "2018-08-15",
+    "track": "恋はMovie",
+    "description": "4thシングル。本人インタビューで、千葉県市川市の大慶園がMV撮影場所と説明されています。",
+    "locationIds": [
+      "daikeien"
+    ],
+    "officialUrl": "https://columbia.jp/artist-info/itomiku/discography/single.html",
+    "videoUrl": "https://www.youtube.com/results?search_query=伊藤美来+恋はMovie+MV",
+    "status": "公式インタビューで撮影地確認"
+  },
+  {
+    "id": "single-hirameki",
+    "category": "single",
+    "name": "閃きハートビート",
+    "releaseDate": "2019-01-16",
+    "track": "閃きハートビート",
+    "description": "5thシングル。公式MVのSpecial Thanks欄に法輪寺・SHIN-SETSU・ガラス工房nazuna薺・おはりばこ・AROMIC styleが記載されています。クレジットは関連の根拠ですが、各地点の登場カットやMV／メイキングの区分までは未照合です。",
+    "locationIds": [
+      "hourinji",
+      "shinsetsu",
+      "nazuna",
+      "oharibako",
+      "aromic-kyoto"
+    ],
+    "officialUrl": "https://columbia.jp/artist-info/itomiku/discography/single.html",
+    "videoUrl": "https://www.youtube.com/watch?v=4YFTPrt8OdM",
+    "status": "公式クレジットあり・カット照合中"
+  },
+  {
+    "id": "single-plunderer",
+    "category": "single",
+    "name": "Plunderer",
+    "releaseDate": "2020-02-12",
+    "track": "Plunderer",
+    "description": "6thシングル。現時点で一般公開された屋外撮影地を確認できていないため、地点は登録していません。",
+    "locationIds": [],
+    "officialUrl": "https://columbia.jp/artist-info/itomiku/discography/single.html",
+    "videoUrl": "https://www.youtube.com/results?search_query=伊藤美来+Plunderer+MV",
+    "status": "屋外聖地未確認"
+  },
+  {
+    "id": "single-kokou",
+    "category": "single",
+    "name": "孤高の光 Lonely dark",
+    "releaseDate": "2020-06-17",
+    "track": "孤高の光 Lonely dark",
+    "description": "7thシングル。本人インタビューで湖畔の早朝撮影に言及がありますが、湖や洋館の正確な所在地は特定できていません。山中湖周辺という候補地域も未確定です。",
+    "locationIds": [
+      "yamanakako-area"
+    ],
+    "officialUrl": "https://columbia.jp/artist-info/itomiku/discography/single.html",
+    "videoUrl": "https://www.youtube.com/results?search_query=伊藤美来+孤高の光+Lonely+dark+MV",
+    "status": "地域・場所とも調査中"
+  },
+  {
+    "id": "single-no6",
+    "category": "single",
+    "name": "No.6",
+    "releaseDate": "2021-04-28",
+    "track": "No.6",
+    "description": "8thシングル。公開情報から屋外撮影地を確定できていません。",
+    "locationIds": [],
+    "officialUrl": "https://columbia.jp/artist-info/itomiku/discography/single.html",
+    "videoUrl": "https://www.youtube.com/results?search_query=伊藤美来+No.6+MV",
+    "status": "屋外聖地未確認"
+  },
+  {
+    "id": "single-pasta",
+    "category": "single",
+    "name": "パスタ",
+    "releaseDate": "2021-12-22",
+    "track": "パスタ",
+    "description": "9thシングル。恵比寿の喫茶銀座が候補として挙がっています。店の所在地と2026年8月9日の閉店は確認できましたが、MVのどのカットに該当するかは未確認です。閉業後も聖地候補として記録を残します。",
+    "locationIds": [
+      "kissaginza"
+    ],
+    "officialUrl": "https://columbia.jp/artist-info/itomiku/discography/single.html",
+    "videoUrl": "https://www.youtube.com/watch?v=9ycB4_XtSX4",
+    "status": "閉業店舗・MV関連は調査中"
+  },
+  {
+    "id": "single-ao100",
+    "category": "single",
+    "name": "青100色",
+    "releaseDate": "2022-04-06",
+    "track": "青100色",
+    "description": "10thシングル。一般公開の屋外ロケ地を確認できていないため、場所は登録していません。",
+    "locationIds": [],
+    "officialUrl": "https://columbia.jp/artist-info/itomiku/discography/single.html",
+    "videoUrl": "https://www.youtube.com/results?search_query=伊藤美来+青100色+MV",
+    "status": "屋外聖地未確認"
+  },
+  {
+    "id": "single-tentosen",
+    "category": "single",
+    "name": "点と線",
+    "releaseDate": "2023-10-11",
+    "track": "点と線",
+    "description": "11thシングル。スタジオ撮影の情報がある一方、屋外撮影の有無を引き続き調査する対象です。",
+    "locationIds": [],
+    "officialUrl": "https://columbia.jp/artist-info/itomiku/discography/single.html",
+    "videoUrl": "https://www.youtube.com/results?search_query=伊藤美来+点と線+MV",
+    "status": "屋外撮影の有無を調査中"
+  },
+  {
+    "id": "single-nowonair",
+    "category": "single",
+    "name": "Now On Air",
+    "releaseDate": "2024-05-01",
+    "track": "Now On Air",
+    "description": "12thシングル。公式MV・メイキングから屋外撮影地を調査する対象ですが、現時点では特定できていません。",
+    "locationIds": [],
+    "officialUrl": "https://columbia.jp/artist-info/itomiku/discography/single.html",
+    "videoUrl": "https://www.youtube.com/results?search_query=伊藤美来+Now+On+Air+MV",
+    "status": "調査中"
+  },
+  {
+    "id": "album-aquaveil",
+    "category": "album",
+    "name": "水彩 ～aquaveil～",
+    "releaseDate": "2017-10-11",
+    "track": "ワタシイロ ほか",
+    "description": "1stアルバム。公式サイトで「ワタシイロ」MV公開を確認。撮影地は未特定です。",
+    "locationIds": [],
+    "officialUrl": "https://columbia.jp/artist-info/itomiku/discography/",
+    "videoUrl": "https://www.youtube.com/results?search_query=伊藤美来+ワタシイロ+MV",
+    "status": "撮影地調査中"
+  },
+  {
+    "id": "album-popskip",
+    "category": "album",
+    "name": "PopSkip",
+    "releaseDate": "2019-07-24",
+    "track": "アルバム収録曲",
+    "description": "2ndアルバム。撮影地が確認できるMV・ジャケット等があるか継続調査します。",
+    "locationIds": [],
+    "officialUrl": "https://columbia.jp/artist-info/itomiku/discography/",
+    "videoUrl": "https://www.youtube.com/results?search_query=伊藤美来+PopSkip+MV",
+    "status": "撮影地調査中"
+  },
+  {
+    "id": "album-39rpm",
+    "category": "album",
+    "name": "39rpm",
+    "releaseDate": "2026-10-07",
+    "track": "rotate ほか",
+    "description": "5thアルバム。公式MVとメイキング映像が公開されています。限定盤付属28ページフォトブックのジャケット撮影は「海」と公式SNSで説明されていますが、海岸名は未確認です。",
+    "locationIds": [
+      "39rpm-coast"
+    ],
+    "officialUrl": "https://columbia.jp/artist-info/itomiku/discography/COCX-42744.html",
+    "videoUrl": "https://www.youtube.com/watch?v=liczqW9ctXU",
+    "status": "海岸の地域・rotate撮影地を調査中"
+  },
+  {
+    "id": "photo-mujaki",
+    "category": "photo",
+    "name": "むじゃき。",
+    "releaseDate": "2016-09-26",
+    "track": "1st写真集",
+    "description": "本人ブログ・インタビューでグアム撮影を確認。個々の海岸や街並みの場所は特定できていません。",
+    "locationIds": [
+      "guam-area"
+    ],
+    "officialUrl": "https://ameblo.jp/itou-miku/entry-12188562831.html",
+    "videoUrl": "https://www.youtube.com/results?search_query=伊藤美来+むじゃき+みく旅+メイキング",
+    "status": "グアム撮影確認・地点未特定"
+  },
+  {
+    "id": "photo-palette",
+    "category": "photo",
+    "name": "palette～みく色さがし～",
+    "releaseDate": "",
+    "track": "写真・連載企画（書誌情報要確認）",
+    "description": "箱根・天成園、玉簾神社、玉簾の瀧などが候補として挙がっています。企画の正式な刊行形態と各カットの対応関係は未確認です。",
+    "locationIds": [
+      "tenseien",
+      "tamadare-falls",
+      "tamadare-shrine"
+    ],
+    "officialUrl": "https://www.hakone.or.jp/5298",
+    "videoUrl": "",
+    "status": "候補地点・企画情報を調査中"
+  },
+  {
+    "id": "photo-sheer",
+    "category": "photo",
+    "name": "Sheer",
+    "releaseDate": "2021-12-10",
+    "track": "写真集・撮影VLOG",
+    "description": "公式写真集VLOGが種子島編・伊東編に分かれて公開され、出版社・本人インタビューでも種子島と伊東で撮影したことが確認できます。個別の海岸・店舗は未特定です。",
+    "locationIds": [
+      "tanegashima-area",
+      "ito-area"
+    ],
+    "officialUrl": "https://www.shogakukan.co.jp/books/09682379",
+    "videoUrl": "https://www.youtube.com/results?search_query=伊藤美来写真集+Sheer+撮影VLOG+伊東編",
+    "status": "撮影地域確認・地点未特定"
+  },
+  {
+    "id": "photo-tsuioku",
+    "category": "photo",
+    "name": "追憶とモノローグ",
+    "releaseDate": "2019-09-14",
+    "track": "週プレ PHOTO BOOK",
+    "description": "集英社の書誌情報でデジタル写真集として確認。撮影場所は特定できていません。",
+    "locationIds": [],
+    "officialUrl": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08000000011740000000",
+    "videoUrl": "",
+    "status": "撮影地調査中"
+  },
+  {
+    "id": "photo-morning",
+    "category": "photo",
+    "name": "morning routine",
+    "releaseDate": "",
+    "track": "デジタル写真集",
+    "description": "デジタル写真集として調査対象に登録。発売日と撮影地は一次資料で未確認のため、現時点では確定情報として掲載していません。",
+    "locationIds": [],
+    "officialUrl": "https://www.google.com/search?q=伊藤美来+morning+routine+写真集",
+    "videoUrl": "",
+    "status": "書誌・撮影地調査中"
+  },
+  {
+    "id": "photo-beyond",
+    "category": "photo",
+    "name": "BEYOND",
+    "releaseDate": "2021-04-19",
+    "track": "週プレ PHOTO BOOK",
+    "description": "集英社の書誌情報でデジタル写真集として確認。撮影場所は特定できていません。",
+    "locationIds": [],
+    "officialUrl": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08000000050107000000",
+    "videoUrl": "",
+    "status": "撮影地調査中"
+  },
+  {
+    "id": "photo-plaid",
+    "category": "photo",
+    "name": "Plaid",
+    "releaseDate": "",
+    "track": "デジタル写真集候補",
+    "description": "指定された調査対象。正式な書誌・発売情報および撮影地を確認できていないため、仮登録です。",
+    "locationIds": [],
+    "officialUrl": "https://www.google.com/search?q=伊藤美来+Plaid+写真集",
+    "videoUrl": "",
+    "status": "書誌情報から要確認"
+  },
+  {
+    "id": "photo-another-palette",
+    "category": "photo",
+    "name": "もう一つのpalette",
+    "releaseDate": "",
+    "track": "デジタル写真集候補",
+    "description": "指定された調査対象。独立した作品か再編集版か、正式な書誌情報を確認する必要があります。",
+    "locationIds": [],
+    "officialUrl": "https://www.google.com/search?q=伊藤美来+もう一つのpalette",
+    "videoUrl": "",
+    "status": "書誌情報から要確認"
+  },
+  {
+    "id": "photo-39rpm-book",
+    "category": "photo",
+    "name": "39rpm 限定盤付属フォトブック",
+    "releaseDate": "2026-10-07",
+    "track": "オールカラー28ページ",
+    "description": "公式SNSで限定盤のジャケット撮影場所は「海」と案内されています。海岸の名前・位置は未確認。",
+    "locationIds": [
+      "39rpm-coast"
+    ],
+    "officialUrl": "https://columbia.jp/artist-info/itomiku/discography/COCX-42744.html",
+    "videoUrl": "",
+    "status": "海岸名を調査中"
+  }
+]
